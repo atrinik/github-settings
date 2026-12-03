@@ -43,6 +43,13 @@
   `.github/workflows/check.yml` and `Conventional PR title` in
   `.github/workflows/pr-title.yml`. The ruleset `03 - Required CI -
   github-settings` requires both.
+- `.github/workflows/org-pr-policy.yml` is the organization's tamper-proof
+  pull-request policy (owner decision, 2026-12-03). An organization ruleset
+  requires it on every repository and pins it by commit SHA, so a pull
+  request elsewhere cannot change it. Keep its checker inline, its job name
+  `Org PR policy`, and its triggers `pull_request` and `merge_group`. A
+  change takes effect only after the owner updates the pinned SHA in the
+  ruleset. `tests/test_org_pr_policy.py` tests it.
 - Pin every action to a full commit SHA with a version comment. The
   organization requires it.
 - Before you push, run:
