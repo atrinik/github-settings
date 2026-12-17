@@ -351,13 +351,6 @@
         "Conventional PR title"
       ]
     },
-    "atrinik": {
-      "profile": "standard",
-      "checks": [
-        "Integration validation",
-        "Conventional PR title"
-      ]
-    },
     "classic": {
       "profile": "standard",
       "checks": [
@@ -402,6 +395,13 @@
       "profile": "standard",
       "checks": [
         "Required checks",
+        "Conventional PR title"
+      ]
+    },
+    "getting-started": {
+      "profile": "standard",
+      "checks": [
+        "Docs validation",
         "Conventional PR title"
       ]
     },
@@ -504,7 +504,7 @@
   "recorded": {
     "teams": {
       "admins": {
-        "atrinik": "admin",
+        "getting-started": "admin",
         "mcp": "admin",
         "nawerhals": "admin",
         "observatory": "admin",
@@ -514,13 +514,13 @@
       "maintainers": {
         ".github": "maintain",
         "agent-integrations": "maintain",
-        "atrinik": "maintain",
         "classic": "maintain",
         "client": "maintain",
         "content": "maintain",
         "content-toolkit": "maintain",
         "deploy-control": "maintain",
         "devcontainer": "maintain",
+        "getting-started": "maintain",
         "github-settings": "maintain",
         "mcp": "maintain",
         "metaserver-worker": "maintain",
