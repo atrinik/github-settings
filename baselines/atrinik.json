@@ -412,6 +412,10 @@
         "Conventional PR title"
       ]
     },
+    "mcp": {
+      "profile": "standard",
+      "checks": []
+    },
     "metaserver-worker": {
       "profile": "standard",
       "checks": [
@@ -501,6 +505,7 @@
     "teams": {
       "admins": {
         "atrinik": "admin",
+        "mcp": "admin",
         "nawerhals": "admin",
         "observatory": "admin",
         "sound": "admin"
@@ -517,6 +522,7 @@
         "deploy-control": "maintain",
         "devcontainer": "maintain",
         "github-settings": "maintain",
+        "mcp": "maintain",
         "metaserver-worker": "maintain",
         "observatory": "maintain",
         "pathfinder": "maintain",
