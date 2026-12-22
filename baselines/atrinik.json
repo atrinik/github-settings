@@ -489,6 +489,13 @@
         "Conventional PR title"
       ]
     },
+    "web-client": {
+      "profile": "standard",
+      "checks": [
+        "Web client validation",
+        "Conventional PR title"
+      ]
+    },
     "web-platform": {
       "profile": "standard",
       "checks": []
@@ -533,6 +540,7 @@
         "service-updater": "maintain",
         "sound": "maintain",
         "tools": "maintain",
+        "web-client": "maintain",
         "web-platform": "maintain",
         "website": "maintain"
       },
